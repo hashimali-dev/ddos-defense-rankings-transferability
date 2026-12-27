@@ -1,0 +1,9 @@
+#!/usr/sbin/nft -f
+# Arm history-based admission: sources NOT in the "known" set share a global
+# budget; known sources are unaffected. Use during spoofed-source floods
+# (SYN flood / reflection). In the paper's simulation this cut such floods to
+# ~7.6% passed but blocked ~32% of a legitimate flash crowd -- do not arm it for
+# a new-sources surge that may be legitimate.
+# Tune the budget (75/second here) to ~5% of your normal packet rate.
+flush chain inet ddosguard history_guard
+add rule inet ddosguard history_guard ip saddr != @known limit rate over 75/second burst 150 packets counter drop

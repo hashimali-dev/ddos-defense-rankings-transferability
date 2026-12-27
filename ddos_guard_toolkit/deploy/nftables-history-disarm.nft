@@ -1,0 +1,3 @@
+#!/usr/sbin/nft -f
+# Disarm history-based admission.
+flush chain inet ddosguard history_guard

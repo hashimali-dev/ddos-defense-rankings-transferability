@@ -1,0 +1,64 @@
+#!/usr/sbin/nft -f
+# =============================================================================
+# nftables-ddos.nft -- host/edge rate-limiting ruleset used with ddos_guard.py
+# =============================================================================
+# DEFENSIVE. Review every threshold against your own capacity and baseline before
+# loading. Test in staging first and keep out-of-band (console) access: a wrong
+# rate limit can lock out legitimate users or yourself.
+#
+# Load:     sudo nft -f nftables-ddos.nft
+# Check:    sudo nft -c -f nftables-ddos.nft          (syntax check, changes nothing)
+# Remove:   sudo nft delete table inet ddosguard
+#
+# Hook: prerouting (after conntrack) so it covers both locally delivered and
+# forwarded traffic. Thresholds are per SOURCE ADDRESS and are starting points:
+# ddos_guard.py baseline prints "per_source_limit" (99.9th percentile of
+# legitimate packets per source per second) -- set the rates below to a small
+# multiple of it.
+# IPv4 meters/sets only; IPv6 gets the invalid-state and blocklist6 rules.
+
+table inet ddosguard
+delete table inet ddosguard
+
+table inet ddosguard {
+    # Filled by ddos_guard.py --emit-nft (human-reviewed), or by hand.
+    set blocklist  { type ipv4_addr; flags timeout; timeout 10m; size 65536; }
+    set blocklist6 { type ipv6_addr; flags timeout; timeout 10m; size 65536; }
+
+    # Allowlist of "known" sources (history-based filtering). Filled from the
+    # ddos_guard baseline model with: ddos_guard.py detect ... --with-known
+    set known { type ipv4_addr; size 262144; }
+
+    # Dynamic per-source meters (state is created automatically, entries expire).
+    set syn_meter { type ipv4_addr; flags dynamic,timeout; timeout 1m; size 65536; }
+    set udp_meter { type ipv4_addr; flags dynamic,timeout; timeout 1m; size 65536; }
+
+    # Empty by default. "Armed" on demand with nftables-history-arm.nft and
+    # "disarmed" with nftables-history-disarm.nft.
+    chain history_guard {
+    }
+
+    chain ddos_input {
+        type filter hook prerouting priority -150; policy accept;
+
+        # 1. Packets conntrack considers invalid are never useful.
+        ct state invalid counter drop
+
+        # 2. Operator/guard blocklists (spoofed floods: do NOT rely on these;
+        #    they work for reflectors and heavy single sources).
+        ip  saddr @blocklist  counter drop
+        ip6 saddr @blocklist6 counter drop
+
+        # 3. History-based admission (no-op unless armed).
+        jump history_guard
+
+        # 4. Per-source SYN rate limit (new TCP connections only).
+        tcp flags & (syn | ack) == syn add @syn_meter { ip saddr limit rate over 50/second burst 100 packets } counter drop
+
+        # 5. Per-source UDP rate limit.
+        meta l4proto udp add @udp_meter { ip saddr limit rate over 300/second burst 600 packets } counter drop
+
+        # 6. ICMP echo-request limit (global).
+        icmp type echo-request limit rate over 20/second burst 40 packets counter drop
+    }
+}
