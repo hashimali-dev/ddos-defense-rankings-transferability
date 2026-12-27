@@ -1,0 +1,2366 @@
+{
+ "main": {
+  "e1": {
+   "D1": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ],
+    "fpr": [
+     0.0,
+     0.0
+    ],
+    "auc": [
+     0.7157826058249322,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0,
+     0.0
+    ],
+    "rec_SYN": [
+     0.0,
+     0.0
+    ]
+   },
+   "D2": {
+    "precision": [
+     1.0,
+     0.0
+    ],
+    "recall": [
+     0.34939550949913645,
+     0.1310886517790146
+    ],
+    "f1": [
+     0.5012984971575736,
+     0.17042728651911282
+    ],
+    "fpr": [
+     0.0,
+     0.0
+    ],
+    "auc": [
+     0.7498404937396399,
+     0.0021725702384336365
+    ],
+    "rec_UDP-Lag": [
+     0.0,
+     0.0
+    ],
+    "rec_SYN": [
+     0.7073426573426573,
+     0.26538576706311007
+    ]
+   },
+   "D3": {
+    "precision": [
+     0.9162830829140031,
+     0.007445349661531942
+    ],
+    "recall": [
+     0.46649395509499125,
+     0.001381692573402432
+    ],
+    "f1": [
+     0.6182220826156419,
+     0.0016701699318621445
+    ],
+    "fpr": [
+     0.0496981891348088,
+     0.0048707116446318754
+    ],
+    "auc": [
+     0.7345236357697132,
+     0.002665543525382583
+    ],
+    "rec_UDP-Lag": [
+     0.061971830985915445,
+     0.0023356512608136773
+    ],
+    "rec_SYN": [
+     0.8548951048951048,
+     0.0024724013328201303
+    ]
+   },
+   "D4": {
+    "precision": [
+     0.9797137319654118,
+     0.009741367238974837
+    ],
+    "recall": [
+     0.4298791018998272,
+     0.004647193107797474
+    ],
+    "f1": [
+     0.5975120530915718,
+     0.0032846889362896947
+    ],
+    "fpr": [
+     0.01046277665995972,
+     0.005153419909402702
+    ],
+    "auc": [
+     0.7481043428098817,
+     0.0035340006627494103
+    ],
+    "rec_UDP-Lag": [
+     0.018309859154929543,
+     0.006917916445207211
+    ],
+    "rec_SYN": [
+     0.8465034965034965,
+     0.0017129298900581899
+    ]
+   }
+  },
+  "after": {
+   "D1": {
+    "alarm_rate": [
+     0.0,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0,
+     0.0
+    ]
+   },
+   "D2": {
+    "alarm_rate": [
+     0.0056945642795513,
+     0.00033638634494595585
+    ],
+    "alarm_rate_label0": [
+     0.00573613766730396,
+     0.000338842146525605
+    ]
+   },
+   "D3": {
+    "alarm_rate": [
+     0.033891285591026714,
+     0.0016546220569964808
+    ],
+    "alarm_rate_label0": [
+     0.03288718929254296,
+     0.0016623452412313756
+    ]
+   },
+   "D4": {
+    "alarm_rate": [
+     0.01228645383951678,
+     0.0030546984108174432
+    ],
+    "alarm_rate_label0": [
+     0.01237615157309228,
+     0.0030769993552384987
+    ]
+   }
+  },
+  "e3": {
+   "global_cap|oracle_d3": {
+    "attack_pass": [
+     0.0007239860509824,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.493577576569929,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1875,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "global_cap|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "global_cap|D2": {
+    "attack_pass": [
+     0.05817788951274074,
+     0.10661382031634806
+    ],
+    "legit_loss_total": [
+     0.1733125045843525,
+     0.01715286890653308
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0625,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.6,
+     1.2000000000000002
+    ]
+   },
+   "global_cap|D3": {
+    "attack_pass": [
+     0.0048306394780605,
+     2.19433750850355e-06
+    ],
+    "legit_loss_total": [
+     0.2293359680141629,
+     0.014768708734006597
+    ],
+    "legit_loss_normal": [
+     0.0669882599093339,
+     0.011179015826409367
+    ],
+    "false_active_frac": [
+     0.09336016096579472,
+     0.012715915741911447
+    ],
+    "ep_mitigated": [
+     0.4125,
+     0.03061862178478973
+    ],
+    "e2e_delay_median": [
+     0.2,
+     0.24494897427831783
+    ]
+   },
+   "global_cap|D4": {
+    "attack_pass": [
+     0.00485953018307488,
+     1.3349970876957715e-05
+    ],
+    "legit_loss_total": [
+     0.2119329249776427,
+     0.02437355681333057
+    ],
+    "legit_loss_normal": [
+     0.006462861792397939,
+     0.002704738267534399
+    ],
+    "false_active_frac": [
+     0.0162977867203219,
+     0.010148507213616494
+    ],
+    "ep_mitigated": [
+     0.15,
+     0.08477912478906587
+    ],
+    "e2e_delay_median": [
+     92.5,
+     103.23516842626839
+    ]
+   },
+   "per_source|oracle_d3": {
+    "attack_pass": [
+     0.0753237743161988,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1875,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "per_source|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "per_source|D2": {
+    "attack_pass": [
+     0.12849073922135637,
+     0.0988047276119397
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0625,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.6,
+     1.2000000000000002
+    ]
+   },
+   "per_source|D3": {
+    "attack_pass": [
+     0.0790883754153865,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.09336016096579472,
+     0.012715915741911447
+    ],
+    "ep_mitigated": [
+     0.4125,
+     0.03061862178478973
+    ],
+    "e2e_delay_median": [
+     0.2,
+     0.24494897427831783
+    ]
+   },
+   "per_source|D4": {
+    "attack_pass": [
+     0.0790883754153865,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0162977867203219,
+     0.010148507213616494
+    ],
+    "ep_mitigated": [
+     0.15,
+     0.08477912478906587
+    ],
+    "e2e_delay_median": [
+     92.5,
+     103.23516842626839
+    ]
+   },
+   "history|oracle_d3": {
+    "attack_pass": [
+     0.5186336851979858,
+     1.883201323726619e-07
+    ],
+    "legit_loss_total": [
+     0.44509345794392524,
+     5.881964389641034e-05
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1875,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history|D2": {
+    "attack_pass": [
+     0.676781341660986,
+     0.1616093291695423
+    ],
+    "legit_loss_total": [
+     0.1099671902962815,
+     0.02859914451681062
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0625,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.6,
+     1.2000000000000002
+    ]
+   },
+   "history|D3": {
+    "attack_pass": [
+     0.5959765577065617,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.14125074567508444,
+     0.007262012718243527
+    ],
+    "legit_loss_normal": [
+     0.02049285133093106,
+     0.0065123247582077335
+    ],
+    "false_active_frac": [
+     0.09336016096579472,
+     0.012715915741911447
+    ],
+    "ep_mitigated": [
+     0.4125,
+     0.03061862178478973
+    ],
+    "e2e_delay_median": [
+     0.2,
+     0.24494897427831783
+    ]
+   },
+   "history|D4": {
+    "attack_pass": [
+     0.5959765577065617,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.12654106184132025,
+     0.0011101407820596878
+    ],
+    "legit_loss_normal": [
+     0.0023945135417877002,
+     0.00022778005279860768
+    ],
+    "false_active_frac": [
+     0.0162977867203219,
+     0.010148507213616494
+    ],
+    "ep_mitigated": [
+     0.15,
+     0.08477912478906587
+    ],
+    "e2e_delay_median": [
+     92.5,
+     103.23516842626839
+    ]
+   },
+   "history+per_source|oracle_d3": {
+    "attack_pass": [
+     0.03877472285147717,
+     1.1910410949015018e-07
+    ],
+    "legit_loss_total": [
+     0.44505368860608474,
+     3.720080917455336e-05
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1875,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history+per_source|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history+per_source|D2": {
+    "attack_pass": [
+     0.10405847331284095,
+     0.11102086056625446
+    ],
+    "legit_loss_total": [
+     0.10995724796182138,
+     0.028594175513584626
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0625,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.6,
+     1.2000000000000002
+    ]
+   },
+   "history+per_source|D3": {
+    "attack_pass": [
+     0.0485479634499617,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.14125074567508444,
+     0.007262012718243527
+    ],
+    "legit_loss_normal": [
+     0.02049285133093106,
+     0.0065123247582077335
+    ],
+    "false_active_frac": [
+     0.09336016096579472,
+     0.012715915741911447
+    ],
+    "ep_mitigated": [
+     0.4125,
+     0.03061862178478973
+    ],
+    "e2e_delay_median": [
+     0.2,
+     0.24494897427831783
+    ]
+   },
+   "history+per_source|D4": {
+    "attack_pass": [
+     0.0485479634499617,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.12654106184132025,
+     0.0011101407820596878
+    ],
+    "legit_loss_normal": [
+     0.0023945135417877002,
+     0.00022778005279860768
+    ],
+    "false_active_frac": [
+     0.0162977867203219,
+     0.010148507213616494
+    ],
+    "ep_mitigated": [
+     0.15,
+     0.08477912478906587
+    ],
+    "e2e_delay_median": [
+     92.5,
+     103.23516842626839
+    ]
+   }
+  },
+  "meta": {
+   "packets": 56060628,
+   "windows": 7054,
+   "median_pps": 28.0,
+   "L_per_source": 1959.0,
+   "cap_C": 12.0,
+   "budget_B": 1,
+   "baseline_pps_normal_train": 8.0,
+   "t_first": 1541247498.651518,
+   "split_time": 1541253840.651518,
+   "t_last": 1541256478.651518,
+   "train_attack_windows": 3090,
+   "test_attack_windows": 1158,
+   "train_windows": 4602,
+   "test_windows": 2152,
+   "distinct_sources": 1274,
+   "after_windows": 11590,
+   "victim": "192.168.50.0/24",
+   "attacker_ips": "172.16.0.5",
+   "intervals": "e4/intervals_audited.csv",
+   "time_range": [
+    "2018-11-03T09:00:00-03:00",
+    "2018-11-03T11:48:00-03:00"
+   ],
+   "after_end": "2018-11-03T17:40:00-03:00",
+   "audit_reference": [
+    "2018-11-03T09:00:00-03:00",
+    "2018-11-03T09:43:00-03:00"
+   ],
+   "audit_max_attacker_packets": 16,
+   "audit_relabelled": 412
+  },
+  "seeds": 5
+ },
+ "published": {
+  "e1": {
+   "D1": {
+    "precision": [
+     0.0,
+     0.0
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "f1": [
+     0.0,
+     0.0
+    ],
+    "fpr": [
+     0.0,
+     0.0
+    ],
+    "auc": [
+     0.6509312220982143,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0,
+     0.0
+    ],
+    "rec_SYN": [
+     0.0,
+     0.0
+    ]
+   },
+   "D2": {
+    "precision": [
+     1.0,
+     0.0
+    ],
+    "recall": [
+     0.3131510416666667,
+     0.0
+    ],
+    "f1": [
+     0.4769459593455627,
+     0.0
+    ],
+    "fpr": [
+     0.0,
+     0.0
+    ],
+    "auc": [
+     0.64110482616342,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0,
+     0.0
+    ],
+    "rec_SYN": [
+     0.4948559670781893,
+     0.0
+    ]
+   },
+   "D3": {
+    "precision": [
+     0.9327586206896552,
+     0.0
+    ],
+    "recall": [
+     0.3522135416666667,
+     0.0
+    ],
+    "f1": [
+     0.5113421550094518,
+     0.0
+    ],
+    "fpr": [
+     0.0633116883116883,
+     0.0
+    ],
+    "auc": [
+     0.6535158363771645,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0567375886524822,
+     0.0
+    ],
+    "rec_SYN": [
+     0.5236625514403292,
+     0.0
+    ]
+   },
+   "D4": {
+    "precision": [
+     0.9897959183673468,
+     0.0
+    ],
+    "recall": [
+     0.3157552083333333,
+     0.0
+    ],
+    "f1": [
+     0.4787759131293188,
+     0.0
+    ],
+    "fpr": [
+     0.0081168831168831,
+     0.0
+    ],
+    "auc": [
+     0.6482065704477814,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0053191489361702,
+     0.0
+    ],
+    "rec_SYN": [
+     0.4958847736625514,
+     0.0
+    ]
+   }
+  },
+  "after": {
+   "D1": {
+    "alarm_rate": [
+     0.0,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0,
+     0.0
+    ]
+   },
+   "D2": {
+    "alarm_rate": [
+     0.0066436583261432,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0,
+     0.0
+    ]
+   },
+   "D3": {
+    "alarm_rate": [
+     0.0332182916307161,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0714285714285714,
+     0.0
+    ]
+   },
+   "D4": {
+    "alarm_rate": [
+     0.0103537532355478,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "e3": {
+   "global_cap|oracle_d3": {
+    "attack_pass": [
+     0.0009605211972941,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.542820143310474,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     1.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "global_cap|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "global_cap|D2": {
+    "attack_pass": [
+     0.0050992458614157,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.181830542127504,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "global_cap|D3": {
+    "attack_pass": [
+     0.0050986900429792,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.2179925757395825,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0940622207781658,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0698051948051948,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "global_cap|D4": {
+    "attack_pass": [
+     0.0050992458614157,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.181830542127504,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "per_source|oracle_d3": {
+    "attack_pass": [
+     0.1292953001280757,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     1.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "per_source|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "per_source|D2": {
+    "attack_pass": [
+     0.1328354873729926,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "per_source|D3": {
+    "attack_pass": [
+     0.1328354873729926,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0698051948051948,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "per_source|D4": {
+    "attack_pass": [
+     0.1328354873729926,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history|oracle_d3": {
+    "attack_pass": [
+     0.5185536338447184,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.5720499055572125,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     1.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history|D2": {
+    "attack_pass": [
+     0.5959764290981332,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1242916790933492,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history|D3": {
+    "attack_pass": [
+     0.5959764290981332,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1349289193756835,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0344407440500365,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0698051948051948,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history|D4": {
+    "attack_pass": [
+     0.5959764290981332,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1242916790933492,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history+per_source|oracle_d3": {
+    "attack_pass": [
+     0.0664099846554218,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.572074758922358,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     1.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history+per_source|D1": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history+per_source|D2": {
+    "attack_pass": [
+     0.0803023109498152,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1242668257282035,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history+per_source|D3": {
+    "attack_pass": [
+     0.0803023905296211,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1349289193756835,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0344407440500365,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0698051948051948,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   },
+   "history+per_source|D4": {
+    "attack_pass": [
+     0.0803023905296211,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1242916790933492,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.5,
+     0.0
+    ],
+    "e2e_delay_median": [
+     55.0,
+     0.0
+    ]
+   }
+  },
+  "meta": {
+   "packets": 56060628,
+   "windows": 7054,
+   "median_pps": 28.0,
+   "L_per_source": 3369.0,
+   "cap_C": 18.0,
+   "budget_B": 1,
+   "baseline_pps_normal_train": 12.0,
+   "t_first": 1541247498.651518,
+   "split_time": 1541253840.651518,
+   "t_last": 1541256478.651518,
+   "train_attack_windows": 2788,
+   "test_attack_windows": 1536,
+   "train_windows": 4602,
+   "test_windows": 2152,
+   "distinct_sources": 1274,
+   "after_windows": 11590,
+   "victim": "192.168.50.0/24",
+   "attacker_ips": "172.16.0.5",
+   "intervals": "e4/intervals_published.csv",
+   "time_range": [
+    "2018-11-03T09:00:00-03:00",
+    "2018-11-03T11:48:00-03:00"
+   ],
+   "after_end": "2018-11-03T17:40:00-03:00",
+   "audit_reference": null,
+   "audit_max_attacker_packets": null,
+   "audit_relabelled": 0
+  },
+  "seeds": 1
+ },
+ "server_only": {
+  "e1": {
+   "D1": {
+    "precision": [
+     1.0,
+     0.0
+    ],
+    "recall": [
+     0.4934143870314083,
+     0.0
+    ],
+    "f1": [
+     0.66078697421981,
+     0.0
+    ],
+    "fpr": [
+     0.0,
+     0.0
+    ],
+    "auc": [
+     0.7667897558274489,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0046296296296296,
+     0.0
+    ],
+    "rec_SYN": [
+     0.9078947368421052,
+     0.0
+    ]
+   },
+   "D2": {
+    "precision": [
+     0.5,
+     0.0
+    ],
+    "recall": [
+     0.0020263424518743,
+     0.0
+    ],
+    "f1": [
+     0.0040363269424823,
+     0.0
+    ],
+    "fpr": [
+     0.0033840947546531,
+     0.0
+    ],
+    "auc": [
+     0.807674043444645,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0,
+     0.0
+    ],
+    "rec_SYN": [
+     0.0037593984962406,
+     0.0
+    ]
+   },
+   "D3": {
+    "precision": [
+     0.9404934687953556,
+     0.0
+    ],
+    "recall": [
+     0.6565349544072948,
+     0.0
+    ],
+    "f1": [
+     0.7732696897374701,
+     0.0
+    ],
+    "fpr": [
+     0.0693739424703891,
+     0.0
+    ],
+    "auc": [
+     0.8697114947789968,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.3194444444444444,
+     0.0
+    ],
+    "rec_SYN": [
+     0.9154135338345863,
+     0.0
+    ]
+   },
+   "D4": {
+    "precision": [
+     0.992,
+     0.0
+    ],
+    "recall": [
+     0.502532928064843,
+     0.0
+    ],
+    "f1": [
+     0.6671149966375253,
+     0.0
+    ],
+    "fpr": [
+     0.0067681895093062,
+     0.0
+    ],
+    "auc": [
+     0.8430038898232008,
+     0.0
+    ],
+    "rec_UDP-Lag": [
+     0.0069444444444444,
+     0.0
+    ],
+    "rec_SYN": [
+     0.9097744360902256,
+     0.0
+    ]
+   }
+  },
+  "after": {
+   "D1": {
+    "alarm_rate": [
+     0.0006333122229259,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0006524221171097,
+     0.0
+    ]
+   },
+   "D2": {
+    "alarm_rate": [
+     0.0079164027865737,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0081552764638721,
+     0.0
+    ]
+   },
+   "D3": {
+    "alarm_rate": [
+     0.0360987967067764,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.00701353775893,
+     0.0
+    ]
+   },
+   "D4": {
+    "alarm_rate": [
+     0.0151994933502216,
+     0.0
+    ],
+    "alarm_rate_label0": [
+     0.0153319197520795,
+     0.0
+    ]
+   }
+  },
+  "e3": {
+   "global_cap|oracle_d3": {
+    "attack_pass": [
+     0.0004932262886761,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1427326552060155,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1764705882352941,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "global_cap|D1": {
+    "attack_pass": [
+     0.0033833799193052,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1087433886586094,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.007531380753138,
+     0.0
+    ],
+    "false_active_frac": [
+     0.015228426395939,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1176470588235294,
+     0.0
+    ],
+    "e2e_delay_median": [
+     12.0,
+     0.0
+    ]
+   },
+   "global_cap|D2": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "global_cap|D3": {
+    "attack_pass": [
+     0.0032745157151447,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.154539453059325,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0610878661087865,
+     0.0
+    ],
+    "false_active_frac": [
+     0.2859560067681895,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.6470588235294118,
+     0.0
+    ],
+    "e2e_delay_median": [
+     0.0,
+     0.0
+    ]
+   },
+   "global_cap|D4": {
+    "attack_pass": [
+     0.0011975012936617,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.11518346021496,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0150627615062761,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0355329949238578,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.2352941176470588,
+     0.0
+    ],
+    "e2e_delay_median": [
+     2.0,
+     0.0
+    ]
+   },
+   "per_source|oracle_d3": {
+    "attack_pass": [
+     0.0036369238732037,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0676207513416815,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1764705882352941,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "per_source|D1": {
+    "attack_pass": [
+     0.0064357207009263,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0572450805008944,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.015228426395939,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1176470588235294,
+     0.0
+    ],
+    "e2e_delay_median": [
+     12.0,
+     0.0
+    ]
+   },
+   "per_source|D2": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "per_source|D3": {
+    "attack_pass": [
+     0.0064229880454689,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0572450805008944,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.2859560067681895,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.6470588235294118,
+     0.0
+    ],
+    "e2e_delay_median": [
+     0.0,
+     0.0
+    ]
+   },
+   "per_source|D4": {
+    "attack_pass": [
+     0.0042689410584688,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0572450805008944,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0355329949238578,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.2352941176470588,
+     0.0
+    ],
+    "e2e_delay_median": [
+     2.0,
+     0.0
+    ]
+   },
+   "history|oracle_d3": {
+    "attack_pass": [
+     0.5855524627581765,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1416815742397137,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1764705882352941,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history|D1": {
+    "attack_pass": [
+     0.6232936451157454,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0983899821109123,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.015228426395939,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1176470588235294,
+     0.0
+    ],
+    "e2e_delay_median": [
+     12.0,
+     0.0
+    ]
+   },
+   "history|D2": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history|D3": {
+    "attack_pass": [
+     0.6232936451157454,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1008944543828265,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.002928870292887,
+     0.0
+    ],
+    "false_active_frac": [
+     0.2859560067681895,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.6470588235294118,
+     0.0
+    ],
+    "e2e_delay_median": [
+     0.0,
+     0.0
+    ]
+   },
+   "history|D4": {
+    "attack_pass": [
+     0.6232936451157454,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1008944543828265,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0355329949238578,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.2352941176470588,
+     0.0
+    ],
+    "e2e_delay_median": [
+     2.0,
+     0.0
+    ]
+   },
+   "history+per_source|oracle_d3": {
+    "attack_pass": [
+     0.0022244744874986,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1416815742397137,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1764705882352941,
+     0.0
+    ],
+    "e2e_delay_median": [
+     3.0,
+     0.0
+    ]
+   },
+   "history+per_source|D1": {
+    "attack_pass": [
+     0.0052040750227158,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0983899821109123,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.015228426395939,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.1176470588235294,
+     0.0
+    ],
+    "e2e_delay_median": [
+     12.0,
+     0.0
+    ]
+   },
+   "history+per_source|D2": {
+    "attack_pass": [
+     1.0,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.0,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.0,
+     0.0
+    ],
+    "e2e_delay_median": [
+     NaN,
+     NaN
+    ]
+   },
+   "history+per_source|D3": {
+    "attack_pass": [
+     0.0051913423672584,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1008944543828265,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.002928870292887,
+     0.0
+    ],
+    "false_active_frac": [
+     0.2859560067681895,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.6470588235294118,
+     0.0
+    ],
+    "e2e_delay_median": [
+     0.0,
+     0.0
+    ]
+   },
+   "history+per_source|D4": {
+    "attack_pass": [
+     0.0030372953802583,
+     0.0
+    ],
+    "legit_loss_total": [
+     0.1008944543828265,
+     0.0
+    ],
+    "legit_loss_normal": [
+     0.0,
+     0.0
+    ],
+    "false_active_frac": [
+     0.0355329949238578,
+     0.0
+    ],
+    "ep_mitigated": [
+     0.2352941176470588,
+     0.0
+    ],
+    "e2e_delay_median": [
+     2.0,
+     0.0
+    ]
+   }
+  },
+  "meta": {
+   "packets": 55527046,
+   "windows": 5085,
+   "median_pps": 192.0,
+   "L_per_source": 86.0,
+   "cap_C": 6.0,
+   "budget_B": 1,
+   "baseline_pps_normal_train": 4.0,
+   "t_first": 1541247511.069479,
+   "split_time": 1541253840.069479,
+   "t_last": 1541256478.069479,
+   "train_attack_windows": 2758,
+   "test_attack_windows": 987,
+   "train_windows": 3207,
+   "test_windows": 1578,
+   "distinct_sources": 32,
+   "after_windows": 6316,
+   "victim": "192.168.50.4",
+   "attacker_ips": "172.16.0.5",
+   "intervals": "e4/intervals_audited.csv",
+   "time_range": [
+    "2018-11-03T09:00:00-03:00",
+    "2018-11-03T11:48:00-03:00"
+   ],
+   "after_end": "2018-11-03T17:40:00-03:00",
+   "audit_reference": [
+    "2018-11-03T09:00:00-03:00",
+    "2018-11-03T09:43:00-03:00"
+   ],
+   "audit_max_attacker_packets": 14,
+   "audit_relabelled": 532
+  },
+  "seeds": 1
+ },
+ "d1_check": {
+  "main": {
+   "D1": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0,
+    "auc": 0.7157826058249322,
+    "rec_UDP-Lag": 0.0,
+    "rec_SYN": 0.0,
+    "after_alarm_rate_label0": 0.0,
+    "zero_mad_features": [
+     "syn_ratio",
+     "new_src_frac"
+    ],
+    "tau": 999999999.9999999
+   },
+   "D1_meanad": {
+    "precision": 0.6666666666666666,
+    "recall": 0.0017271157167530224,
+    "f1": 0.0034453057708871662,
+    "fpr": 0.001006036217303823,
+    "auc": 0.6845972206294764,
+    "rec_UDP-Lag": 0.0035211267605633804,
+    "rec_SYN": 0.0,
+    "after_alarm_rate_label0": 0.0035633582478706762,
+    "zero_mad_features": [
+     "syn_ratio",
+     "new_src_frac"
+    ],
+    "tau": 35.60005976580941
+   }
+  },
+  "server_only": {
+   "D1": {
+    "precision": 1.0,
+    "recall": 0.49341438703140833,
+    "f1": 0.66078697421981,
+    "fpr": 0.0,
+    "auc": 0.7667897558274489,
+    "rec_UDP-Lag": 0.004629629629629629,
+    "rec_SYN": 0.9078947368421053,
+    "after_alarm_rate_label0": 0.0006524221171097701,
+    "zero_mad_features": [
+     "h_src",
+     "h_dport",
+     "syn_ratio",
+     "new_src_frac",
+     "top1_share"
+    ],
+    "tau": 2807354922.057604
+   },
+   "D1_meanad": {
+    "precision": 0.5,
+    "recall": 0.0010131712259371835,
+    "f1": 0.002022244691607685,
+    "fpr": 0.001692047377326565,
+    "auc": 0.7491972632376565,
+    "rec_UDP-Lag": 0.0,
+    "rec_SYN": 0.0018796992481203006,
+    "after_alarm_rate_label0": 0.008318381993149567,
+    "zero_mad_features": [
+     "h_src",
+     "h_dport",
+     "syn_ratio",
+     "new_src_frac",
+     "top1_share"
+    ],
+    "tau": 45.851559009835505
+   }
+  }
+ },
+ "facts": {
+  "main": {
+   "eval_packets": 55710455,
+   "eval_attacker_packets": 55488055,
+   "eval_attack_packets": 55482097,
+   "attacker_packets_in_normal_windows": 5958,
+   "normal_window_pps_median": 8.0,
+   "attack_window_pps_median": 16110.0,
+   "flood_pps_max": 43537,
+   "test_legit_packets": 40232,
+   "test_legit_share_in_attack_windows": 0.5723304831974547,
+   "after_windows": 11590,
+   "after_attacker_packets_per_window_median": 2.0,
+   "windows_by_family": {
+    "train": {
+     "MSSQL": 807,
+     "UDP": 729,
+     "LDAP": 596,
+     "NetBIOS": 556,
+     "PortMap": 402
+    },
+    "test": {
+     "SYN": 572,
+     "UDP-Lag": 568,
+     "UDP": 18
+    }
+   },
+   "warmup_from": "09:18:18",
+   "warmup_to": "09:30:12",
+   "train_from": "09:30:13",
+   "train_to": "11:03:59",
+   "test_from": "11:04:00",
+   "test_to": "11:47:58",
+   "after_from": "11:48:03",
+   "after_to": "17:36:40",
+   "attacker_pps": {
+    "pre_attack": {
+     "p50": 0.0,
+     "p90": 4.0,
+     "max": 16.0
+    },
+    "PortMap": {
+     "p50": 2.0,
+     "p90": 10.0,
+     "max": 436.0
+    },
+    "UDP-Lag": {
+     "p50": 4.0,
+     "p90": 12.0,
+     "max": 106.0
+    },
+    "after": {
+     "p50": 2.0,
+     "p90": 8.0,
+     "max": 40.0
+    }
+   },
+   "syn_flood_from": "11:29:17",
+   "syn_flood_to": "11:37:17",
+   "audited_eval_windows": 328,
+   "audited_after_windows": 84,
+   "outside_published_over_1000pps": {
+    "windows": 19,
+    "max_pps": 3452
+   }
+  },
+  "server_only": {
+   "eval_packets": 55490082,
+   "eval_attacker_packets": 55488055,
+   "eval_attack_packets": 55482443,
+   "attacker_packets_in_normal_windows": 5612,
+   "normal_window_pps_median": 4.0,
+   "attack_window_pps_median": 16483.0,
+   "flood_pps_max": 43038,
+   "test_legit_packets": 2795,
+   "test_legit_share_in_attack_windows": 0.1449016100178891,
+   "after_windows": 6316,
+   "after_attacker_packets_per_window_median": 4.0,
+   "windows_by_family": {
+    "train": {
+     "MSSQL": 798,
+     "UDP": 725,
+     "LDAP": 539,
+     "NetBIOS": 515,
+     "PortMap": 181
+    },
+    "test": {
+     "SYN": 532,
+     "UDP-Lag": 432,
+     "UDP": 23
+    }
+   },
+   "warmup_from": "09:18:31",
+   "warmup_to": "09:44:29",
+   "train_from": "09:44:32",
+   "train_to": "11:03:58",
+   "test_from": "11:04:00",
+   "test_to": "11:47:58",
+   "after_from": "11:48:10",
+   "after_to": "17:36:41",
+   "attacker_pps": {
+    "pre_attack": {
+     "p50": 4.0,
+     "p90": 8.0,
+     "max": 14.0
+    },
+    "PortMap": {
+     "p50": 4.0,
+     "p90": 12.0,
+     "max": 430.0
+    },
+    "UDP-Lag": {
+     "p50": 6.0,
+     "p90": 12.0,
+     "max": 104.0
+    },
+    "after": {
+     "p50": 4.0,
+     "p90": 10.0,
+     "max": 38.0
+    }
+   },
+   "syn_flood_from": "11:29:17",
+   "syn_flood_to": "11:37:17",
+   "audited_eval_windows": 347,
+   "audited_after_windows": 185,
+   "outside_published_over_1000pps": {
+    "windows": 19,
+    "max_pps": 3404
+   }
+  }
+ }
+}
