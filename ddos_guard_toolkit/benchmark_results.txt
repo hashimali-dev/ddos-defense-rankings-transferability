@@ -1,0 +1,21 @@
+seed 100: alerts=3 detected=1/1 fa_flash=2 fa_normal=0
+seed 101: alerts=3 detected=3/3 fa_flash=0 fa_normal=0
+seed 102: alerts=3 detected=3/3 fa_flash=0 fa_normal=0
+seed 103: alerts=3 detected=2/2 fa_flash=1 fa_normal=0
+seed 104: alerts=4 detected=4/4 fa_flash=0 fa_normal=0
+seed 105: alerts=3 detected=1/1 fa_flash=2 fa_normal=0
+seed 106: alerts=3 detected=3/3 fa_flash=0 fa_normal=0
+seed 107: alerts=3 detected=3/3 fa_flash=0 fa_normal=0
+seed 108: alerts=4 detected=4/4 fa_flash=0 fa_normal=0
+seed 109: alerts=4 detected=2/2 fa_flash=2 fa_normal=0
+seed 110: alerts=4 detected=3/3 fa_flash=1 fa_normal=0
+seed 111: alerts=4 detected=4/4 fa_flash=0 fa_normal=0
+
+=== SUMMARY ===
+http   episodes=  5 detected=  5 (1.00)  hint-correct=5/5
+pulse  episodes=  8 detected=  8 (1.00)  hint-correct=8/8
+syn    episodes=  5 detected=  5 (1.00)  hint-correct=4/5
+udp    episodes= 15 detected= 15 (1.00)  hint-correct=15/15
+alerts overlapping attack episodes=33 for 33 episodes (1.00 per episode)
+flash episodes=8  alerts overlapping flash only=8  alerts in normal traffic=0  total alerts=41
+hints on flash-only alerts: {'new-sources-surge (flash-crowd or botnet; needs review)': 7, 'volume-or-composition anomaly (unclassified)': 1}
