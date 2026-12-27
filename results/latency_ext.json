@@ -1,0 +1,56 @@
+[
+ {
+  "det": "D1",
+  "lat_median_ms": 0.008150003850460052,
+  "lat_p95_ms": 0.01780000457074493,
+  "batch_ms_per_window": 0.00016104999667732045,
+  "peak_alloc_kb": 3.3515625,
+  "model_kb": 0.369140625,
+  "n_params": null
+ },
+ {
+  "det": "D2",
+  "lat_median_ms": 6.9851000007474795,
+  "lat_p95_ms": 9.442875000240747,
+  "batch_ms_per_window": 0.010034850005467888,
+  "peak_alloc_kb": 16.4716796875,
+  "model_kb": 2250.1689453125,
+  "n_params": null
+ },
+ {
+  "det": "D3",
+  "lat_median_ms": 7.2361000056844205,
+  "lat_p95_ms": 9.837099994911116,
+  "batch_ms_per_window": 0.008219150004151743,
+  "peak_alloc_kb": 14.66015625,
+  "model_kb": 1547.2294921875,
+  "n_params": null
+ },
+ {
+  "det": "D4",
+  "lat_median_ms": 0.11419999646022916,
+  "lat_p95_ms": 0.2161099975637627,
+  "batch_ms_per_window": 0.000488099998619873,
+  "peak_alloc_kb": 2.5693359375,
+  "model_kb": 28.7099609375,
+  "n_params": null
+ },
+ {
+  "det": "D5",
+  "lat_median_ms": 0.30300000798888505,
+  "lat_p95_ms": 0.46358499312191276,
+  "batch_ms_per_window": 0.003775350000069011,
+  "peak_alloc_kb": 4.36328125,
+  "model_kb": 25.30859375,
+  "n_params": 5537
+ },
+ {
+  "det": "D6",
+  "lat_median_ms": 0.1901499999803491,
+  "lat_p95_ms": 0.28142000373918563,
+  "batch_ms_per_window": 0.004343850006989669,
+  "peak_alloc_kb": 4.36328125,
+  "model_kb": 20.5986328125,
+  "n_params": 4193
+ }
+]

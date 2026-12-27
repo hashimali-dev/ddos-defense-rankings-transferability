@@ -1,0 +1,15 @@
+{
+ "seconds_wall": 1928.292048215866,
+ "workers": 10,
+ "seeds": [
+  0,
+  20
+ ],
+ "python": "3.12.10",
+ "numpy": "2.4.6",
+ "pandas": "3.0.1",
+ "sklearn": "1.9.0",
+ "scipy": "1.17.1",
+ "torch": "2.12.0+cpu",
+ "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+}
